@@ -1,0 +1,6 @@
+{
+  "name": "Campanha de Imóveis SP | Mooca, Tatuapé e Vila Ema",
+  "description": "Landing page exclusiva para lançamentos e oportunidades imobiliárias na Mooca, Tatuapé e Vila Ema com cadastro direto via formulário.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
